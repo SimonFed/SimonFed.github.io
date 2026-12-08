@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://argonservis92.ru/sitemap.xml
